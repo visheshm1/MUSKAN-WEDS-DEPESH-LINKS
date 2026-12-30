@@ -62,7 +62,7 @@
   function copy(t,b){try{navigator.clipboard.writeText(t).then(function(){flash(b,'Copied')},function(){prompt('Copy this:',t)})}catch(e){prompt('Copy this:',t)}}
   document.addEventListener('input',upd);document.addEventListener('change',upd);
   $('#copy').onclick=function(){copy(link(),this)};
-  $('#msg').onclick=function(){var n=$('#who').value.trim();copy('Hello'+(n?' '+n:'')+',\nMuskan aur Depesh ki shaadi mein aap sabhi ko dil se nimantran hai.\nAapka invite yahan hai: '+link(),this)};
+  $('#msg').onclick=function(){var n=$('#who').value.trim();copy('Hello'+(n?' '+n:'')+',\nMuskan aur Depesh ki shaadi mein aapko dil se nimantran hai.\nAapka invite yahan hai: '+link(),this)};
   upd();
 })();
 </script>
